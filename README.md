@@ -26,4 +26,4 @@
 Ready to streamline your workspace? Get the latest version and start sharing your peripherals right away.
 
 👉 **[Download from Releases](../../releases)**
-                          
+                           
